@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+local_paths.md
+private_paths.md
+extracted_payware/
+temp/
+tmp/
